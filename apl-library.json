@@ -1,20 +1,20 @@
 {
-  "name": "ai_model_scanner",
-  "package": "ai-model-scanner",
-  "version": "1.0.0",
-  "title": "مكتبة ai_model_scanner — مكتبة ai_model_scanner للغة APL للغة APL",
-  "description": "مكتبة ai_model_scanner للغة APL. كلمات عربية للغة APL تلف حزمة ai_model_scanner.",
-  "entry": "ai_model_scanner_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ai-model-scanner"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ai_model_scanner"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ai_model_scanner"
+ "name": "ai_model_scanner",
+ "package": "ai-model-scanner",
+ "version": "1.0.0",
+ "title": "مكتبة ai_model_scanner للغة APL",
+ "description": "مكتبة ai_model_scanner للغة APL. كلمات عربية للغة APL تلف حزمة ai_model_scanner.",
+ "entry": "ai_model_scanner_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ai-model-scanner"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ai_model_scanner"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ai_model_scanner"
 }
